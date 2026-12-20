@@ -21,6 +21,14 @@ The skin is designed for Kodi 21 (Omega). The helper add-on provides the custom 
 
 See `skin.darkmatter/README.md` and `skin.darkmatter/DARK_MATTER_HELPER_INSTALL.txt` for the component-specific notes.
 
+## Browse downloads from Kodi File Manager
+
+The GitHub Pages workflow publishes the add-on ZIPs with a browsable index at:
+
+`https://xxdigital.github.io/.DarkMatter/kodi-source/`
+
+After the workflow deploys, add that URL as a source in Kodi's File Manager. Then open **Add-ons → Install from zip file** and select the skin or Helper ZIP. The first deployment runs after this change reaches `main`; GitHub Pages must use **GitHub Actions** as its build and deployment source.
+
 ## Development notes
 
 - Keep the two add-ons in their own folders; each folder is an independently packaged Kodi add-on.
@@ -39,4 +47,4 @@ This repository starter was assembled from the two ZIP archives supplied for the
 - `skin_darkmatter-0_9_161.zip`
 - `script_darkmatter_helper-0_6_1.zip`
 
-The original component files are retained; this starter adds only this top-level README and `.gitignore`.
+The original add-on ZIPs are retained and published for Kodi downloads.
