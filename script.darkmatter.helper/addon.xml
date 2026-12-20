@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="script.darkmatter.helper" name="Dark Matter Helper" version="0.6.1" provider-name="Dark Matter project">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1" />
+  </requires>
+  <extension point="xbmc.python.script" library="default.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Companion tools for the Dark Matter Kodi skin.</summary>
+    <description lang="en_GB">Browse installed video and music add-ons, save bottom-bar destinations, and manage reusable widget and custom-menu definitions. Includes separate JSON stores, safer cross-platform storage replacement, and command/version diagnostics for Kodi 21.</description>
+    <platform>all</platform>
+    <license>GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+  </extension>
+</addon>
