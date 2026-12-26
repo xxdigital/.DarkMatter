@@ -6,7 +6,7 @@ Source repository for the **Dark Matter** Kodi skin and its companion **Dark Mat
 
 | Add-on | Folder | Version in published ZIP |
 |---|---|---:|
-| Dark Matter skin | `skin.darkmatter/` | `0.9.169` |
+| Dark Matter skin | `skin.darkmatter/` | `0.9.170` |
 | Dark Matter Helper | `script.darkmatter.helper/` | `0.6.3` |
 
 The skin is designed for Kodi 21 (Omega). The helper add-on provides the custom menu and widget management tools used by the skin.
@@ -44,7 +44,7 @@ The skin's existing `LICENSE.txt` identifies Estuary, its contributors, and the 
 
 The latest published add-on ZIPs are:
 
-- `skin_darkmatter-0_9_169.zip`
+- `skin_darkmatter-0_9_170.zip`
 - `script_darkmatter_helper-0_6_3.zip`
 
 They are published from this repository as `skin.darkmatter.zip` and `script.darkmatter.helper.zip`.
